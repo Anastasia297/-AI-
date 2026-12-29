@@ -26,6 +26,8 @@ application-*.local.yml
 *.p12
 *.pfx
 *.jks
+
+# Exclude generated packages
 *.jar
 *.war
 *.nar
